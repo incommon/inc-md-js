@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>InCommon Federation Info: Entities</title>
+
+		<!-- jQuery and jQuery UI -->
+		<link type="text/css" href="../js/jquery/jquery-ui-1.9.2.custom/css/custom-theme/jquery-ui-1.9.2.custom.css" rel="stylesheet" />
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/js/jquery-1.8.3.js"></script>
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/js/jquery-ui-1.9.2.custom.min.js"></script>
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/development-bundle/external/jquery.cookie.js"></script>
+
+		<link type="text/css" href="../css/info-template.css?deployDate=2015-06-02T12:00:00Z" rel="stylesheet" />
+		<link type="text/css" href="./css/entity.css?deployDate=2014-12-14T14:00:00Z" rel="stylesheet" />
+		<link type="text/css" href="./css/all-entities.css?deployDate=2014-12-14T14:00:00Z" rel="stylesheet" />
+
+		<script type="text/javascript" src="../js/jquery/plugins/jquery.json-metadata.js?deployDate=2015-06-02T12:00:00Z"></script>
+		<script type="text/javascript" src="../js/jquery/plugins/jquery.error-handler.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="../js/library/http-utils.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="../js/library/SAMLEntity.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/entity-dom.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/entity-link-handler.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/all-entities-dom.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/all-entities.js?deployDate=2014-12-14T14:00:00Z"></script>
+	</head>
+	<body>
+
+		<nav>
+			<div id="primary-nav-bar"><!-- future enhancement --></div>
+		</nav>
+
+		<div id="incommon-header">
+		  <img width="800" height="85" src="../images/beta_header_federation.jpg" alt="InCommon LLC" />
+		</div>
+
+		<nav>
+			<div id="secondary-nav-bar"><span id="secondary-nav-bar-prompt">Federation Info:</span> <span class="nav-component"><a href="./about.html">About</a></span> <span class="nav-component"><a href="./all-orgs.html">Organizations</a></span> <span class="nav-component"><a href="./all-entities.html">Entities</a></span></div>
+		</nav>
+
+		<div id="loading"><img src="../images/ajax-loader.gif" alt="Loading" /></div>
+
+		<noscript>
+			<p>JavaScript must be enabled in order for you to use this web application, but it seems JavaScript is either disabled or not supported by your browser. To use this web application, enable JavaScript by changing your browser settings, then <a href="">reload this page</a>.</p>
+		</noscript>
+
+		<div id="page-content">
+
+			<div class="body">
+
+				<h1>Federation Info: Entities</h1>
+				
+				<div id="primary-content">
+
+					<div id="tabs">
+						<ul>
+							<li id="idps-tab"><a href="#IdPs">IdPs</a></li>
+							<li id="sps-tab"><a href="#SPs">SPs</a></li>
+						</ul>
+						<div id="IdPs">
+
+							<div id="list_of_idps">
+
+								<p class="alpha-selector"><a href="#IdPs_A">A</a> | <a href="#IdPs_B">B</a> | <a href="#IdPs_C">C</a> | <a href="#IdPs_D">D</a> | <a href="#IdPs_E">E</a> | <a href="#IdPs_F">F</a> | <a href="#IdPs_G">G</a> | <a href="#IdPs_H">H</a> | <a href="#IdPs_I">I</a> | <a href="#IdPs_J">J</a> | <a href="#IdPs_K">K</a> | <a href="#IdPs_L">L</a> | <a href="#IdPs_M">M</a> | <a href="#IdPs_N">N</a> | <a href="#IdPs_O">O</a> | <a href="#IdPs_P">P</a> | <a href="#IdPs_Q">Q</a> | <a href="#IdPs_R">R</a> | <a href="#IdPs_S">S</a> | <a href="#IdPs_T">T</a> | <a href="#IdPs_U">U</a> | <a href="#IdPs_V">V</a> | <a href="#IdPs_W">W</a> | <a href="#IdPs_X">X</a> | <a href="#IdPs_Y">Y</a> | <a href="#IdPs_Z">Z</a> | <a href="#IdPs_Other">Other IdPs</a></p>
+
+								<div class="section_header" id="IdPs_A"><strong>A</strong></div>
+								<div class="section_content" id="idpA"></div>
+								<div class="section_header" id="IdPs_B"><strong>B</strong></div>
+								<div class="section_content" id="idpB"></div>
+								<div class="section_header" id="IdPs_C"><strong>C</strong></div>
+								<div class="section_content" id="idpC"></div>
+								<div class="section_header" id="IdPs_D"><strong>D</strong></div>
+								<div class="section_content" id="idpD"></div>
+								<div class="section_header" id="IdPs_E"><strong>E</strong></div>
+								<div class="section_content" id="idpE"></div>
+								<div class="section_header" id="IdPs_F"><strong>F</strong></div>
+								<div class="section_content" id="idpF"></div>
+								<div class="section_header" id="IdPs_G"><strong>G</strong></div>
+								<div class="section_content" id="idpG"></div>
+								<div class="section_header" id="IdPs_H"><strong>H</strong></div>
+								<div class="section_content" id="idpH"></div>
+								<div class="section_header" id="IdPs_I"><strong>I</strong></div>
+								<div class="section_content" id="idpI"></div>
+								<div class="section_header" id="IdPs_J"><strong>J</strong></div>
+								<div class="section_content" id="idpJ"></div>
+								<div class="section_header" id="IdPs_K"><strong>K</strong></div>
+								<div class="section_content" id="idpK"></div>
+								<div class="section_header" id="IdPs_L"><strong>L</strong></div>
+								<div class="section_content" id="idpL"></div>
+								<div class="section_header" id="IdPs_M"><strong>M</strong></div>
+								<div class="section_content" id="idpM"></div>
+								<div class="section_header" id="IdPs_N"><strong>N</strong></div>
+								<div class="section_content" id="idpN"></div>
+								<div class="section_header" id="IdPs_O"><strong>O</strong></div>
+								<div class="section_content" id="idpO"></div>
+								<div class="section_header" id="IdPs_P"><strong>P</strong></div>
+								<div class="section_content" id="idpP"></div>
+								<div class="section_header" id="IdPs_Q"><strong>Q</strong></div>
+								<div class="section_content" id="idpQ"></div>
+								<div class="section_header" id="IdPs_R"><strong>R</strong></div>
+								<div class="section_content" id="idpR"></div>
+								<div class="section_header" id="IdPs_S"><strong>S</strong></div>
+								<div class="section_content" id="idpS"></div>
+								<div class="section_header" id="IdPs_T"><strong>T</strong></div>
+								<div class="section_content" id="idpT"></div>
+								<div class="section_header" id="IdPs_U"><strong>U</strong></div>
+								<div class="section_content" id="idpU"></div>
+								<div class="section_header" id="IdPs_V"><strong>V</strong></div>
+								<div class="section_content" id="idpV"></div>
+								<div class="section_header" id="IdPs_W"><strong>W</strong></div>
+								<div class="section_content" id="idpW"></div>
+								<div class="section_header" id="IdPs_X"><strong>X</strong></div>
+								<div class="section_content" id="idpX"></div>
+								<div class="section_header" id="IdPs_Y"><strong>Y</strong></div>
+								<div class="section_content" id="idpY"></div>
+								<div class="section_header" id="IdPs_Z"><strong>Z</strong></div>
+								<div class="section_content" id="idpZ"></div>
+								<div class="section_header" id="IdPs_Other"><strong>Other IdPs</strong></div>
+								<div class="section_content" id="idpOther"></div>
+							</div>
+
+						</div><!-- end list_of_idps -->
+
+						<div id="SPs">
+
+							<div id="list_of_sps">
+
+								<p class="alpha-selector"><a href="#SPs_A">A</a> | <a href="#SPs_B">B</a> | <a href="#SPs_C">C</a> | <a href="#SPs_D">D</a> | <a href="#SPs_E">E</a> | <a href="#SPs_F">F</a> | <a href="#SPs_G">G</a> | <a href="#SPs_H">H</a> | <a href="#SPs_I">I</a> | <a href="#SPs_J">J</a> | <a href="#SPs_K">K</a> | <a href="#SPs_L">L</a> | <a href="#SPs_M">M</a> | <a href="#SPs_N">N</a> | <a href="#SPs_O">O</a> | <a href="#SPs_P">P</a> | <a href="#SPs_Q">Q</a> | <a href="#SPs_R">R</a> | <a href="#SPs_S">S</a> | <a href="#SPs_T">T</a> | <a href="#SPs_U">U</a> | <a href="#SPs_V">V</a> | <a href="#SPs_W">W</a> | <a href="#SPs_X">X</a> | <a href="#SPs_Y">Y</a> | <a href="#SPs_Z">Z</a> | <a href="#SPs_Other">Other SPs</a></p>
+
+								<div class="section_header" id="SPs_A"><strong>A</strong></div>
+								<div class="section_content" id="spA"></div>
+								<div class="section_header" id="SPs_B"><strong>B</strong></div>
+								<div class="section_content" id="spB"></div>
+								<div class="section_header" id="SPs_C"><strong>C</strong></div>
+								<div class="section_content" id="spC"></div>
+								<div class="section_header" id="SPs_D"><strong>D</strong></div>
+								<div class="section_content" id="spD"></div>
+								<div class="section_header" id="SPs_E"><strong>E</strong></div>
+								<div class="section_content" id="spE"></div>
+								<div class="section_header" id="SPs_F"><strong>F</strong></div>
+								<div class="section_content" id="spF"></div>
+								<div class="section_header" id="SPs_G"><strong>G</strong></div>
+								<div class="section_content" id="spG"></div>
+								<div class="section_header" id="SPs_H"><strong>H</strong></div>
+								<div class="section_content" id="spH"></div>
+								<div class="section_header" id="SPs_I"><strong>I</strong></div>
+								<div class="section_content" id="spI"></div>
+								<div class="section_header" id="SPs_J"><strong>J</strong></div>
+								<div class="section_content" id="spJ"></div>
+								<div class="section_header" id="SPs_K"><strong>K</strong></div>
+								<div class="section_content" id="spK"></div>
+								<div class="section_header" id="SPs_L"><strong>L</strong></div>
+								<div class="section_content" id="spL"></div>
+								<div class="section_header" id="SPs_M"><strong>M</strong></div>
+								<div class="section_content" id="spM"></div>
+								<div class="section_header" id="SPs_N"><strong>N</strong></div>
+								<div class="section_content" id="spN"></div>
+								<div class="section_header" id="SPs_O"><strong>O</strong></div>
+								<div class="section_content" id="spO"></div>
+								<div class="section_header" id="SPs_P"><strong>P</strong></div>
+								<div class="section_content" id="spP"></div>
+								<div class="section_header" id="SPs_Q"><strong>Q</strong></div>
+								<div class="section_content" id="spQ"></div>
+								<div class="section_header" id="SPs_R"><strong>R</strong></div>
+								<div class="section_content" id="spR"></div>
+								<div class="section_header" id="SPs_S"><strong>S</strong></div>
+								<div class="section_content" id="spS"></div>
+								<div class="section_header" id="SPs_T"><strong>T</strong></div>
+								<div class="section_content" id="spT"></div>
+								<div class="section_header" id="SPs_U"><strong>U</strong></div>
+								<div class="section_content" id="spU"></div>
+								<div class="section_header" id="SPs_V"><strong>V</strong></div>
+								<div class="section_content" id="spV"></div>
+								<div class="section_header" id="SPs_W"><strong>W</strong></div>
+								<div class="section_content" id="spW"></div>
+								<div class="section_header" id="SPs_X"><strong>X</strong></div>
+								<div class="section_content" id="spX"></div>
+								<div class="section_header" id="SPs_Y"><strong>Y</strong></div>
+								<div class="section_content" id="spY"></div>
+								<div class="section_header" id="SPs_Z"><strong>Z</strong></div>
+								<div class="section_content" id="spZ"></div>
+								<div class="section_header" id="SPs_Other"><strong>Other SPs</strong> </div>
+								<div class="section_content" id="spOther"></div>
+							</div>
+
+						</div><!-- end list_of_sps -->
+
+					</div><!-- end tabs -->
+				
+				</div><!-- end primary-content -->
+
+			</div><!-- end body -->
+
+			<div class="footer">
+				<div class="footer-right">
+					<div>Questions? Visit our <a href="https://spaces.internet2.edu/x/5IOVAQ">FAQ</a> or contact &lt;&#105;&#110;&#102;&#111;&#064;&#105;&#110;&#099;&#111;&#109;&#109;&#111;&#110;&#046;&#111;&#114;&#103;&gt;</div>
+				</div>
+				<div class="footer-left">
+					<div><em>InCommon LLC</em></div>
+					<div><a href="http://incommon.org/">http://incommon.org/</a></div>
+				</div>
+			</div><!-- end footer -->
+
+		</div><!-- end page-content -->
+
+	</body>
+</html>

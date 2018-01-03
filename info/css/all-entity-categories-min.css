@@ -1,0 +1,17 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+th {
+	/* unused */
+}
+td {
+	font-size: 90%;
+	text-align: center;
+	padding: 0 1.0em;
+}
+#external-link {
+	font-size: smaller;
+}
+

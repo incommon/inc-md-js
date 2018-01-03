@@ -1,0 +1,18 @@
+.entity-count-heading {
+	width: 7.0em;
+}
+.entity-count {
+	text-align: center;
+}
+
+caption {
+	font-weight: bold;
+	font-size: 110%;
+}
+.table-row-heading {
+	text-align: right;
+	font-style: italic;
+}
+.table-row-data {
+	text-align: right;
+}

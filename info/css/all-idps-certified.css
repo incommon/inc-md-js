@@ -1,0 +1,27 @@
+th {
+	/* unused */
+}
+th.name-heading {
+	/* unused */
+}
+th.certification-heading {
+	/* unused */
+}
+th.number-heading {
+	text-align: center;
+}
+td {
+	/* unused */
+}
+#primary-content {
+	width: 40em;
+	float: right;
+	margin-bottom: 2ex;
+	margin-left: 1.5em;
+}
+#secondary-content {
+	/* unused */
+}
+#assurance-logos {
+	/* unused */
+}

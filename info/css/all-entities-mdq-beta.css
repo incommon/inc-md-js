@@ -1,0 +1,81 @@
+th {
+	/* unused */
+}
+th.name-heading {
+	/* unused */
+}
+th.registrar-header {
+	/* unused */
+}
+th.number-header {
+	text-align: center;
+	width: 6.0em;
+}
+th.total-footer {
+	text-align: right;
+}
+th.number-footer {
+	text-align: center;
+}
+td {
+	/* unused */
+}
+td.number-body {
+	text-align: center;
+}
+#primary-content {
+	width: 48em;
+	float: right;
+	margin-bottom: 2ex;
+	margin-left: 1.5em;
+}
+#secondary-content {
+	width: 40em;
+}
+
+/*
+ * The following is a hack that works around a bug in jQuery UI.
+ */
+#primary-content .ui-tabs .ui-tabs-panel a:link { 
+	color: #0000FF; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:visited { 
+	color: #800080; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:active { 
+	color: #FF0000; 
+}
+
+#search-link-container {
+	text-align: right;
+}
+#search-link {
+	font-size: 80%;
+}
+#form-container {
+	margin-bottom: 2ex; 
+	padding: 0 1em 1ex 1em; 
+	border: 1px solid LightBlue;
+}
+.name-value-container {
+	margin-top: 1.5ex;
+}
+.generalized-label {
+	font-weight: bold;
+}
+.entityid {
+	font-family: "monospace";
+	font-size: 120%;
+}
+.indented-element {
+	margin-left: 2em;
+}
+.some-url {
+	font-family: "monospace";
+}
+#master-checkbox {
+	margin: 0;
+}
+.registrar-checkbox {
+	margin: 0;
+}

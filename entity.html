@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>InCommon Federation Entity</title>
+
+		<script type="text/javascript" src="./js/library/http-utils.js"></script>
+		<script type="text/javascript">
+			(function (linkObj) {
+				// a redirect page
+				var redirectPage = "./info/about.html";
+
+				// handle a missing query string
+				if (linkObj.search == null || linkObj.search == "") {
+					// redirect the browser
+					window.location = redirectPage;
+					return;
+				}
+
+				// process the old 'entityid' query string parameter
+				var entityID = utils.getParameterByName(linkObj, 'entityid');
+				// handle a missing query string parameter
+				if (entityID == null || entityID == "") {
+					// redirect the browser
+					window.location = redirectPage;
+					return;
+				}
+
+				// initialize a completely new query string
+				var search = utils.initQueryString('entityID', entityID);
+
+				// process the 'technical' query string parameter (if any)
+				var paramValue = utils.getParameterByName(linkObj, 'technical');
+				if (paramValue != null && paramValue != "") {
+					search = utils.appendParameter(search, 'technical', paramValue);
+				}
+
+				var url = "./info/entity.html" + search;
+				// redirect to the new URL
+				window.location.replace( url );
+			}(window.location));
+		</script>
+	</head>
+	<body>
+		<p>The page you requested no longer exists. Visit the new <a href="./info/about.html">Federation Info Pages</a>.</p>
+	</body>
+</html>

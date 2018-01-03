@@ -1,0 +1,48 @@
+th {
+	/* unused */
+}
+th.name-heading {
+	/* unused */
+}
+th.category-heading {
+	/* unused */
+}
+th.number-heading {
+	text-align: center;
+}
+td {
+	/* unused */
+}
+#primary-content {
+	width: 50em;
+	float: right;
+	margin-bottom: 3ex;
+	margin-left: 1.5em;
+}
+#secondary-content {
+	/* unused */
+}
+
+/*
+ * The following is a hack that works around a bug in jQuery UI.
+ */
+#primary-content .ui-tabs .ui-tabs-panel a:link { 
+	color: #0000FF; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:visited { 
+	color: #800080; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:active { 
+	color: #FF0000; 
+}
+
+td.no-research-and-scholarship {
+	/* no-op */
+}
+td.incommon-research-and-scholarship {
+	background-color: #FFB6C1;
+}
+td.refeds-research-and-scholarship {
+	background-color: #90EE90;
+}
+

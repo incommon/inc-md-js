@@ -1,0 +1,12 @@
+/*
+ * The following is a hack that works around a bug in jQuery UI.
+ */
+#primary-content .ui-tabs .ui-tabs-panel a:link { 
+ color: #0000FF; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:visited { 
+ color: #800080; 
+}
+#primary-content .ui-tabs .ui-tabs-panel a:active { 
+ color: #FF0000; 
+}

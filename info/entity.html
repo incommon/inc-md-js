@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>InCommon Federation Entity</title>
+
+		<!-- jQuery and jQuery UI -->
+		<link type="text/css" href="../js/jquery/jquery-ui-1.9.2.custom/css/custom-theme/jquery-ui-1.9.2.custom.css" rel="stylesheet" />
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/js/jquery-1.8.3.js"></script>
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/js/jquery-ui-1.9.2.custom.min.js"></script>
+		<script type="text/javascript" src="../js/jquery/jquery-ui-1.9.2.custom/development-bundle/external/jquery.cookie.js"></script>
+
+		<link type="text/css" href="../css/info-template.css?deployDate=2015-06-02T12:00:00Z" rel="stylesheet" />
+		<link type="text/css" href="./css/entity.css?deployDate=2014-12-14T14:00:00Z" rel="stylesheet" />
+
+		<script type="text/javascript" src="../js/jquery/plugins/jquery.json-metadata.js?deployDate=2015-06-02T12:00:00Z"></script>
+		<script type="text/javascript" src="../js/jquery/plugins/jquery.error-handler.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="../js/library/http-utils.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="../js/library/SAMLEntity.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/entity-dom.js?deployDate=2014-12-14T14:00:00Z"></script>
+		<script type="text/javascript" src="./js/entity.js?deployDate=2014-12-14T14:00:00Z"></script>
+	</head>
+	<body>
+
+		<div id="loading"><img src="../images/ajax-loader.gif" alt="Loading" /></div>
+
+		<noscript>
+			<p>JavaScript must be enabled in order for you to use this web application, but it seems JavaScript is either disabled or not supported by your browser. To use this web application, enable JavaScript by changing your browser settings, then <a href="">reload this page</a>.</p>
+		</noscript>
+
+		<div id="entity-page-content">
+
+			<div class="header">
+				<div id="MDUI-Logo"></div>
+			</div><!-- end header -->
+
+			<div class="body">
+				<div id="technical-info-link-container"><a id="technical-info-link" href="./entity.html">technical info</a></div>
+				<table class="metadata-table">
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading"><span id="displayname-heading"></span>:</td>
+						<td id="MDUI-DisplayName" class="metadata-table-content"></td>
+					</tr>
+					<tr id="entity-id-row" class="metadata-table-row">
+						<td class="metadata-table-heading">Entity ID:</td>
+						<td id="entity-id" class="metadata-table-content"></td>
+					</tr>
+					<tr id="entity-attributes-row" class="metadata-table-row">
+						<td class="metadata-table-heading">Entity Attributes:</td>
+						<td id="entity-attributes" class="metadata-table-content"></td>
+					</tr>
+					<tr id="description-row" class="metadata-table-row">
+						<td class="metadata-table-heading">Description:</td>
+						<td id="MDUI-Description" class="metadata-table-content"></td>
+					</tr>
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading">Information URL:</td>
+						<td id="MDUI-InformationURL" class="metadata-table-content"></td>
+					</tr>
+					<tr id="errorURL-row" class="metadata-table-row">
+						<td class="metadata-table-heading">Error URL:</td>
+						<td id="errorURL" class="metadata-table-content"></td>
+					</tr>
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading">Privacy Statement URL:</td>
+						<td id="MDUI-PrivacyStatementURL" class="metadata-table-content"></td>
+					</tr>
+					<tr id="requested-attributes-row" class="metadata-table-row">
+						<td class="metadata-table-heading">Requested Attributes:</td>
+						<td id="requested-attributes" class="metadata-table-content"></td>
+					</tr>
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading"><span id="technical-contact-heading">Technical Contacts</span>:</td>
+						<td id="technical-contacts" class="metadata-table-content"></td>
+					</tr>
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading"><span id="administrative-contact-heading">Administrative Contacts</span>:</td>
+						<td id="administrative-contacts" class="metadata-table-content"></td>
+					</tr>
+					<tr class="metadata-table-row">
+						<td class="metadata-table-heading"><span id="support-contact-heading">Support Contacts</span>:</td>
+						<td id="support-contacts" class="metadata-table-content"></td>
+					</tr>
+				</table>
+				<div id="site-admin-notice" class="boxed-content"></div>
+			</div><!-- end body -->
+
+			<div class="footer">
+				<!--<div id="footer-separator" class="ui-widget-header ui-corner-all"></div>-->
+				<div class="footer-right">
+					<div>Questions? Visit our <a href="https://spaces.internet2.edu/x/5IOVAQ">FAQ</a> or contact &lt;&#105;&#110;&#102;&#111;&#064;&#105;&#110;&#099;&#111;&#109;&#109;&#111;&#110;&#046;&#111;&#114;&#103;&gt;</div>
+				</div>
+				<div class="footer-left">
+					<div id="small-participant-logo"><img src="../images/InC_Participant_150.jpg" width="55" alt="This organization is an InCommon participant in good standing." /></div>
+					<div>This InCommon <span id="entity-role">entity</span> is owned by:</div>
+					<div id="org-link-container">some organization</div>
+				</div>
+			</div><!-- end footer -->
+
+		</div><!-- end entity-page-content -->
+
+	</body>
+</html>
